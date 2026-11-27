@@ -1,0 +1,83 @@
+/*
+  Design tokens for the Noisy Data Cleaning Platform.
+
+  This is built as a lab-instrument, not a generic SaaS dashboard: sharp
+  4px radii instead of pill-shaped everything, a signal/noise color pair
+  (green = clean/kept, rust = suspicious/flagged) instead of a single
+  generic "brand" accent, and a monospace face reserved for IDs, scores
+  and other evidence data so numeric review data reads as data.
+*/
+
+:root {
+  /* Base palette */
+  --color-ink: #14181f;
+  --color-ink-soft: #232a35;
+  --color-bg: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-border: #e2e5ea;
+  --color-text: #14181f;
+  --color-text-muted: #5b6472;
+  --color-text-inverse: #f7f8fa;
+
+  /* Signal / noise semantics (not generic brand colors) */
+  --color-signal: #2f6f4e;       /* clean, kept, correct */
+  --color-signal-bg: #e8f2ec;
+  --color-noise: #b5451b;        /* suspicious, flagged, disagreement */
+  --color-noise-bg: #fbeae3;
+  --color-caution: #a37a1f;      /* pending / needs review */
+  --color-caution-bg: #f7efdd;
+  --color-info: #2c5f8a;         /* neutral model/data info */
+  --color-info-bg: #e7eff5;
+
+  /* Typography */
+  --font-ui: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.5rem;
+  --text-xl: 2rem;
+
+  /* Layout */
+  --sidebar-width: 232px;
+  --header-height: 60px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --shadow-card: 0 1px 2px rgba(20, 24, 31, 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --color-ink: #0d1015;
+    --color-bg: #10131a;
+    --color-surface: #171b23;
+    --color-border: #262c37;
+    --color-text: #e8eaee;
+    --color-text-muted: #8b93a3;
+    --color-signal-bg: #16261e;
+    --color-noise-bg: #2c1a12;
+    --color-caution-bg: #2b2313;
+    --color-info-bg: #16222d;
+  }
+}
+
+:root[data-theme='dark'] {
+  --color-ink: #0d1015;
+  --color-bg: #10131a;
+  --color-surface: #171b23;
+  --color-border: #262c37;
+  --color-text: #e8eaee;
+  --color-text-muted: #8b93a3;
+  --color-signal-bg: #16261e;
+  --color-noise-bg: #2c1a12;
+  --color-caution-bg: #2b2313;
+  --color-info-bg: #16222d;
+}

@@ -1,0 +1,27 @@
+.backend-status {
+  min-height: 32px;
+  margin: 10px 24px 0;
+  padding: 6px 10px;
+  border: 1px solid var(--border, #d8dee8);
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: calc(100% - 48px);
+  font-size: 12px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
+}
+.backend-status-online { color: #1e6a43; }
+.backend-status-degraded { color: #8a6200; }
+.backend-status-offline { color: #a33a2a; }
+.backend-status-checking { color: #536273; }
+.backend-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  flex: 0 0 auto;
+}
+.backend-status-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

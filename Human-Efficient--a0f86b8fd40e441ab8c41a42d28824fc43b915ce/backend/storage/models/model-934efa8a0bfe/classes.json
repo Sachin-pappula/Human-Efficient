@@ -1,0 +1,39 @@
+{
+  "labels": [
+    "automobile",
+    "bike",
+    "bottle",
+    "buildings",
+    "cat",
+    "dog",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "seg_pred",
+    "street"
+  ],
+  "dataset_labels": [
+    "buildings",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "seg_pred",
+    "street"
+  ],
+  "architecture": "ResNet-18",
+  "version": "ResNet-18 Vf91d v1",
+  "pretrained": true,
+  "parent_model": "C:\\Human Efficient Project\\backend\\storage\\models\\model-84bd6153f8a4\\model.pt",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}

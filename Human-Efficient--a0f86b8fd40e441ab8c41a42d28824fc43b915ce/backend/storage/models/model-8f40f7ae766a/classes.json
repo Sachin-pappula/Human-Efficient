@@ -1,0 +1,30 @@
+{
+  "labels": [
+    "automobile",
+    "bike",
+    "bottle",
+    "cat",
+    "dog"
+  ],
+  "dataset_labels": [
+    "automobile",
+    "bike",
+    "bottle",
+    "cat",
+    "dog"
+  ],
+  "architecture": "ResNet-18",
+  "version": "ResNet-18 V3c7f v1",
+  "pretrained": true,
+  "parent_model": "C:\\Human Efficient Project\\backend\\storage\\models\\model-b4e3297b8514\\model.pt",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}
